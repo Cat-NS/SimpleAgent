@@ -13,4 +13,4 @@ This is an local ai agent app. Agent may: search in internet (or open url), exec
 1. 404 | Ollama not found - Download ollama from the official site (find there powershell command and paste it to powershell)
 2. Application crashing on start - maybe the ai model not found, use ollama pull (model name)
 3. Agent dont wants use tools to change file and other - Try disable connected mcp and try again
-
+4. Cant open file - Install python.
